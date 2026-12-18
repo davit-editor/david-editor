@@ -150,42 +150,52 @@
       background-size: 24px 24px;
     }
   </style>
-<style id="editor-editorial-skin">
-  .ambient-glow,
-  [class*="blur-3xl"] {
-    display: none !important;
+  <style id="neon-glass-skin">
+  .ambient-glow {
+    position: fixed;
+    top: -22vh;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 95vw;
+    height: 62vh;
+    background: radial-gradient(ellipse at center, rgba(139, 92, 246, 0.28) 0%, rgba(217, 70, 239, 0.14) 45%, rgba(8, 8, 12, 0) 75%);
+    filter: blur(85px);
+    pointer-events: none;
+    z-index: 0;
   }
 
-  .glass-nav,
-  .glass-card,
+  .glass-card {
+    background: rgba(18, 18, 24, 0.68);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    transition: all 0.25s ease;
+  }
+
   .glass-card:hover {
-    background: #141619 !important;
-    backdrop-filter: none !important;
-    -webkit-backdrop-filter: none !important;
-    border-color: rgba(255, 255, 255, 0.12) !important;
-    box-shadow: none !important;
-    transform: none !important;
+    border-color: rgba(139, 92, 246, 0.45);
+    box-shadow: 0 12px 32px -12px rgba(139, 92, 246, 0.35);
+    transform: translateY(-2px);
   }
 
-  [class*="bg-gradient-"],
-  .text-transparent.bg-clip-text {
-    background: none !important;
-    -webkit-background-clip: border-box !important;
-    background-clip: border-box !important;
-    color: #f2f0ec !important;
+  .glass-nav {
+    background: rgba(8, 8, 10, 0.8);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
   }
 
-  input[type="range"]::-webkit-slider-thumb {
-    background: #ece6da !important;
-    border-color: #111214 !important;
-    box-shadow: none !important;
+  .neon-text {
+    background: linear-gradient(90deg, #a78bfa, #f472b6, #38bdf8);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
   }
 
-  input[type="range"]::-moz-range-thumb {
-    background: #ece6da !important;
-    border-color: #111214 !important;
-    box-shadow: none !important;
-  }
+  .neon-btn {
+    background: linear-gradient(135deg, #8b5cf6, #d946ef);
+    box-shadow: 0 0 24px rgba(139, 92, 246, 0.45);
+    color: #ffffff;
 </style>
 </head>
 <body class="min-h-screen flex flex-col relative selection:bg-violet-500/30 selection:text-white">
