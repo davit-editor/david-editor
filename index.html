@@ -150,6 +150,72 @@
       background-size: 24px 24px;
     }
   </style>
+  <style id="editor-editorial-skin">
+  :root {
+    --bg-base: #0d0e10;
+    --bg-surface: #141619;
+    --bg-elevated: #1b1e23;
+    --border-hairline: rgba(255, 255, 255, 0.11);
+    --text-primary: #f2f0ec;
+    --text-muted: #9ea3ad;
+    --accent-paper: #ece6da;
+    --accent-ink: #111214;
+  }
+
+  body,
+  .bg-slate-950,
+  .bg-gray-950,
+  .bg-black {
+    background-color: var(--bg-base) !important;
+    background-image: none !important;
+    color: var(--text-primary) !important;
+  }
+
+  [class*="blur-"],
+  [class*="from-purple"],
+  [class*="from-fuchsia"],
+  [class*="from-indigo"],
+  [class*="via-purple"],
+  [class*="to-pink"] {
+    background-image: none !important;
+    filter: none !important;
+    box-shadow: none !important;
+  }
+
+  .card,
+  [class*="rounded-2xl"],
+  [class*="rounded-3xl"],
+  [class*="backdrop-blur"] {
+    background: var(--bg-surface) !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    border: 1px solid var(--border-hairline) !important;
+    box-shadow: none !important;
+  }
+
+  button[type="submit"],
+  .btn-primary,
+  [class*="bg-purple"],
+  [class*="bg-violet"],
+  [class*="bg-indigo"] {
+    background: var(--accent-paper) !important;
+    color: var(--accent-ink) !important;
+    border: 1px solid var(--accent-paper) !important;
+    box-shadow: none !important;
+  }
+
+  input,
+  select,
+  textarea {
+    background: var(--bg-elevated) !important;
+    border: 1px solid var(--border-hairline) !important;
+    color: var(--text-primary) !important;
+  }
+
+  a {
+    text-underline-offset: 3px;
+  }
+</style>
 </head>
 <body class="min-h-screen flex flex-col relative selection:bg-violet-500/30 selection:text-white">
   <!-- Декоративное свечение на фоне -->
